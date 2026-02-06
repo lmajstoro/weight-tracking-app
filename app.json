@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Weight Tracking",
+    "slug": "weight-tracking-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.weighttracking.app"
+    },
+    "android": {
+      "package": "com.weighttracking.app"
+    },
+    "plugins": []
+  }
+}
+
